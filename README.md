@@ -20,7 +20,7 @@ Hey, I'm **aZerato** — curious about how things work under the hood, always ti
 
 * **[`tldl-summaries`](https://github.com/aZerato/tldl-summaries)** — Offline-first local audio transcription and summarization with automated multi-platform builds (Windows, Linux, macOS).
 * **Fitness & telemetry tools** — Web apps and experiments around running pace smoothing (`.fit` files), workouts, and training data.
-* **Coaching & agent middleware** — Privacy-aware MCP servers and local tooling connecting sports platforms and coding agents without unnecessary cloud friction.
+* **[`HALex`](https://github.com/aZerato/HALex)** — Coaching & agent middleware — Privacy-aware MCP servers and local tooling connecting sports platforms and coding agents without unnecessary cloud friction.
 
 ---
 
