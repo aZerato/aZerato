@@ -8,9 +8,9 @@
 
 ### About me
 
-Hey, I'm **aZerato** — curious about how things work under the hood, always tinkering, learning, and building side projects.
+Hey, I'm **Jean-Phi / aZerato** — curious about how things work under the hood, always tinkering, learning, and building side projects.
 
-* **Code & tools:** Mostly working with **JavaScript / TypeScript** and **.NET**, alongside containers, CI/CD, local LLMs (`llama.cpp`), MCP servers, and spec-driven workflows (`AGENTS.md`, `architecture.md`).
+* **Code & tools:** Mostly working with **JavaScript / TypeScript** and **.NET**, alongside containers, CI/CD, do some tests with local LLMs (`llama.cpp`)
 * **Outside the screen:** Running, CrossFit, cycling, and spending time outdoors.
 * **Photography:** Shooting snapshots and moments over at [@jp_ctx](https://www.instagram.com/jp_ctx/).
 
@@ -33,3 +33,7 @@ Hey, I'm **aZerato** — curious about how things work under the hood, always ti
 <img src="https://github-stats-extended.vercel.app/api/top-langs/?username=aZerato&layout=compact&theme=tokyonight&hide_border=true" alt="aZerato Top Languages" />
 
 </div>
+
+### Fuel
+
+[☕A coffee for me ?](https://paypal.me/JCARTOUX?locale.x=fr_CA&country.x=CA)
